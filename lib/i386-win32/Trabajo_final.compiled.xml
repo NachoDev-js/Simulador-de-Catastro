@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\i386-win32\fpc.exe" Date="1429737572"/>
+  <Params Value=" -MObjFPC -Scghi -O1 -gw2 -godwarfsets -gl -l -vewnhibq &quot;-FiC:\Users\Neo Informática\Documents\ALGORITMO\trabajo_final_algoritmo\lib\i386-win32&quot; &quot;-FuC:\Users\Neo Informática\Documents\ALGORITMO\trabajo_final_algoritmo\&quot; &quot;-FUC:\Users\Neo Informática\Documents\ALGORITMO\trabajo_final_algoritmo\lib\i386-win32\&quot; &quot;-FEC:\Users\Neo Informática\Documents\ALGORITMO\trabajo_final_algoritmo\&quot; &quot;-oC:\Users\Neo Informática\Documents\ALGORITMO\trabajo_final_algoritmo\Trabajo_final.exe&quot; Trabajo_final.lpr"/>
+</CONFIG>

@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="Trabajo_final.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <CursorPos X="12" Y="6"/>
+        <UsageCount Value="80"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="unit_archivo_propietarios.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="Unit_archivo_propietarios"/>
+        <EditorIndex Value="6"/>
+        <TopLine Value="24"/>
+        <CursorPos X="13" Y="34"/>
+        <UsageCount Value="80"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="unit_archivo_terreno.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="Unit_archivo_terreno"/>
+        <EditorIndex Value="7"/>
+        <CursorPos X="23" Y="9"/>
+        <UsageCount Value="80"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="unit_arboles.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <CursorPos X="56" Y="6"/>
+        <UsageCount Value="80"/>
+      </Unit>
+      <Unit>
+        <Filename Value="unit_arbol.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="Unit_arbol"/>
+        <EditorIndex Value="5"/>
+        <TopLine Value="13"/>
+        <CursorPos X="42" Y="60"/>
+        <UsageCount Value="80"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="listas.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="LISTAS"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="6"/>
+        <CursorPos X="19" Y="49"/>
+        <UsageCount Value="80"/>
+      </Unit>
+      <Unit>
+        <Filename Value="lista_contenido.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="26" Y="59"/>
+        <UsageCount Value="80"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="cola.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="COLA"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="11"/>
+        <CursorPos X="36" Y="54"/>
+        <UsageCount Value="80"/>
+      </Unit>
+      <Unit>
+        <Filename Value="otros_procedimientos.pas"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="4"/>
+        <CursorPos X="25" Y="31"/>
+        <UsageCount Value="35"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="menu.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="MENU"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="7"/>
+        <CursorPos X="6" Y="14"/>
+        <UsageCount Value="34"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\tp viejo\unitarchivos_atenciones.pas"/>
+        <UnitName Value="UnitARCHIVOS_ATENCIONES"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="3"/>
+        <CursorPos X="33" Y="45"/>
+        <UsageCount Value="3"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\tp viejo\cola.pas"/>
+        <UnitName Value="COLA"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="3"/>
+        <UsageCount Value="3"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\tp viejo\lista_contenido.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="6"/>
+        <UsageCount Value="3"/>
+      </Unit>
+      <Unit>
+        <Filename Value="procedimientos.pas"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="112"/>
+        <CursorPos X="26" Y="122"/>
+        <UsageCount Value="33"/>
+        <Loaded Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="138" Column="23" TopLine="125"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="32" Column="21" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="8" Column="65"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="152" Column="23" TopLine="142"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="175" Column="23" TopLine="165"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="96" Column="8" TopLine="101"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="33" Column="12" TopLine="25"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="51" Column="9" TopLine="42"/>
+      </Position>
+      <Position>
+        <Filename Value="menu.pas"/>
+        <Caret Line="17" Column="33" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="146" Column="65" TopLine="27"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="8" Column="84" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="152" Column="35" TopLine="142"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="167" Column="35" TopLine="157"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="190" Column="35" TopLine="180"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="249" Column="7" TopLine="240"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="250" Column="7" TopLine="241"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="212" Column="16" TopLine="201"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="211" Column="19" TopLine="195"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="255" Column="17" TopLine="179"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="246" Column="7" TopLine="179"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="196" Column="16" TopLine="212"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="249" Column="14" TopLine="237"/>
+      </Position>
+      <Position>
+        <Filename Value="unit_archivo_propietarios.pas"/>
+        <Caret Line="35" Column="7" TopLine="22"/>
+      </Position>
+      <Position>
+        <Filename Value="menu.pas"/>
+        <Caret Line="15" Column="17" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="menu.pas"/>
+        <Caret Line="16" Column="17" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="unit_archivo_propietarios.pas"/>
+        <Caret Line="4" Column="90"/>
+      </Position>
+      <Position>
+        <Filename Value="menu.pas"/>
+        <Caret Line="14" Column="7" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="unit_archivo_propietarios.pas"/>
+        <Caret Line="4" Column="65"/>
+      </Position>
+      <Position>
+        <Filename Value="unit_archivo_propietarios.pas"/>
+        <Caret Line="37" Column="15" TopLine="24"/>
+      </Position>
+      <Position>
+        <Filename Value="procedimientos.pas"/>
+        <Caret Line="123" Column="11" TopLine="112"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode="default">
+        <Mode Name="default"/>
+      </Modes>
+    </RunParams>
+    <HistoryLists>
+      <List Name="LaunchingApplication" Type="File" Count="1">
+        <Item1 Value="C:\WINDOWS\system32\cmd.exe /C ${TargetCmdLine}"/>
+      </List>
+      <List Name="WorkingDirectory" Type="File" Count="1"/>
+      <List Name="CommandLineParameters" Count="1"/>
+    </HistoryLists>
+  </ProjectSession>
+</CONFIG>
